@@ -1,0 +1,13 @@
+# --- OEM Project Memory ---
+# Commit-friendly
+.oem/wiki/**
+.oem/concept_registry.json
+
+# Local runtime state (do not commit)
+.oem/state/**
+.oem/reports/**
+.oem/backups/**
+.oem/**/*.sqlite
+.oem/**/*.db
+.oem/.cache/**
+.oem/.runtime/**

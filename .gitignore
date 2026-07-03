@@ -1,0 +1,22 @@
+# Local runtime state
+.oem/state/
+.oem/reports/
+.oem/backups/
+.oem/**/*.sqlite
+.oem/**/*.db
+.oem/.cache/
+.oem/.runtime/
+
+# Archives
+*.tar.gz
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
